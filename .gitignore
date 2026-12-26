@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Datasets (raw, cleaned & Hugging Face cache) — downloaded/built via src/01_ingest.py
+data/*
+!data/.gitkeep
+
+# Trained model binaries & generated artifacts
+models/*
+!models/.gitkeep
+alerts/motifs/*
+!alerts/motifs/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.env
