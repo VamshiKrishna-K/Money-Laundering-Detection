@@ -1,6 +1,6 @@
 # Command Reference Guide (PowerShell)
 
-Copy-paste commands to run from the project root (`c:\Users\vamsh\OneDrive\Desktop\Minor`).
+Copy-paste commands to run from the project root .
 
 ## 1. Environment Setup
 
