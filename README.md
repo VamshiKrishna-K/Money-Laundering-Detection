@@ -1,4 +1,4 @@
-# Explainable Graph-Based Money-Laundering Detection & Alert Prioritisation
+# Explainable Graph-Based Money-Laundering Detection & Alert Prioritisation 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-GNN-EE4C2C?logo=pytorch&logoColor=white)
@@ -176,3 +176,5 @@ Final held-out test-mask metrics will replace these reference targets upon compl
 
 ## Acknowledgements & License
 Developed for educational and portfolio use. Dataset provided by **AMLGentex** ([`AMLGentex/us_100K_difficult`](https://huggingface.co/datasets/AMLGentex/us_100K_difficult), MIT License). Please cite AMLGentex appropriately when referencing or extending this work.
+
+Team - Vamshi Krishna, Sreekar, Yashash Chandra
